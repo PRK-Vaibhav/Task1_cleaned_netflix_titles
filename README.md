@@ -22,7 +22,8 @@ To clean and preprocess the raw Netflix dataset by handling missing values, dupl
 A clean, structured dataset ready for analysis or visualization.
 
 ## 📁 Files Included
-- `task1_cleaning.py`
+- `data_cleaning_task1.py`
+-`netflix_titles.csv`
 - `netflix_titles_cleaned.csv`
 - `README.md`
 
