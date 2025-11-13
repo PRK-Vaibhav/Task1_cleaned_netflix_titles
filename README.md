@@ -23,7 +23,7 @@ A clean, structured dataset ready for analysis or visualization.
 
 ## 📁 Files Included
 - `data_cleaning_task1.py`
--`netflix_titles.csv`
+- `netflix_titles.csv`
 - `netflix_titles_cleaned.csv`
 - `README.md`
 
